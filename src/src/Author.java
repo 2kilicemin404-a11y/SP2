@@ -13,4 +13,21 @@ public class Author {
 
 
     }
+
+
+    void addTitle(Title title){
+
+
+    }
+
+
+    double calculateRoyalties(){
+
+
+    }
+
+    String getName(){
+        return name;
+    }
+
 }
