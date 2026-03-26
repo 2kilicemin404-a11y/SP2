@@ -12,13 +12,30 @@ public abstract class Title {
     }
 
     double calculateRoyalty(){
-
+return calculatePoints() * RATE;
     }
 
    abstract double calculatePoints();
 
 
-    abstract double convertLiteratureType();
+
+
+     double convertLiteratureType() {
+         if (literatureType.equals("BI")) {
+             return 3;
+         } else if (literatureType.equals("TE")) {
+             return 6;
+         } else if (literatureType.equals("LYRIK")) {
+             return 6;
+         } else if (literatureType.equals("SKØN")) {
+             return 1.7;
+         } else if (literatureType.equals("FAG")) {
+
+         }
+         return 1;
+     }
+
+
 
 
 }
