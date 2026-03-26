@@ -13,6 +13,6 @@ public class AudioBook extends Title {
 
     @Override
     double calculatePoints(){
-
+return (durationInMinutes * 0.5) * convertLiteratureType() * copies;
     }
 }

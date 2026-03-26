@@ -15,11 +15,10 @@ public abstract class Title {
 
     }
 
-    double calculatePoints{
+   abstract double calculatePoints();
 
-    }
 
-    double convertLiteratureType{
+    abstract double convertLiteratureType();
 
-    }
+
 }
