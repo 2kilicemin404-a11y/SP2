@@ -15,9 +15,8 @@ public abstract class Title {
 return calculatePoints() * RATE;
     }
 
-    double calculatePoints(){
-        return poits * RATE;
-    }
+    abstract double calculatePoints();
+
 
 
 
