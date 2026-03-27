@@ -16,13 +16,17 @@ public class Author {
 
 
     void addTitle(Title title){
-addTitle(title);
+titles.add(title);
 
     }
 
 
     double calculateRoyalties(){
-
+        double total = 0.0;
+        for (Title title : titles) {
+            total += title.calculateRoyalty();
+        }
+        return total;
 
     }
 
